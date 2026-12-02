@@ -1,0 +1,7 @@
+,5,15,30,45
+No deblurring,98.3,94.6,79.0,28.0
+Wiener (true kernel),99.6,99.8,98.9,98.1
+R-L (true kernel),99.5,99.5,99.5,98.7
+Wiener (estimated),99.6,99.8,99.0,98.0
+R-L (estimated),99.5,99.5,99.5,98.6
+Restormer,99.6,99.2,95.7,88.8

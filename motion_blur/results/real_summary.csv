@@ -1,0 +1,5 @@
+method,accuracy,failed,missed,extra,seconds
+none,66.47,3,21.71,1.29,0.0
+wiener,71.25,0,18.75,6.8,1.07
+rl,78.95,1,13.53,0.68,6.24
+restormer,73.16,1,17.37,3.26,14.98

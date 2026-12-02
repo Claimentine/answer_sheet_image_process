@@ -9,3 +9,10 @@ ai/results/rectified/
 dataset/*/
 __pycache__/
 *.pyc
+# motion blur
+__pycache__/
+.ipynb_checkpoints/
+motion_blur/real/
+motion_blur/results/real/
+motion_blur/third_party/
+motion_blur/*.ipynb
