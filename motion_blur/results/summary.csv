@@ -1,0 +1,7 @@
+,psnr,seconds,missed,extra
+No deblurring,21.92,0.0,15.93,0.0
+Wiener (true kernel),25.44,1.14,0.53,0.0
+R-L (true kernel),25.3,19.79,0.41,0.01
+Wiener (estimated),25.37,1.28,0.52,0.0
+R-L (estimated),25.25,19.95,0.41,0.03
+Restormer,26.22,10.09,2.29,0.31
