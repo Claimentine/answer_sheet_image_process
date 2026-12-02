@@ -1,0 +1,5 @@
+tilt  0: detected 20/20 | hough err med 0.11 deg | corner err med 1.8 px | residual full med 2.5 px, rot-only med 3.1 px
+tilt 10: detected 20/20 | hough err med 0.50 deg | corner err med 1.5 px | residual full med 2.0 px, rot-only med 72.1 px
+tilt 20: detected 20/20 | hough err med 1.31 deg | corner err med 1.4 px | residual full med 1.9 px, rot-only med 119.5 px
+tilt 30: detected 20/20 | hough err med 6.06 deg | corner err med 1.5 px | residual full med 2.1 px, rot-only med 158.6 px
+tilt 45: detected 20/20 | hough err med 5.96 deg | corner err med 1.4 px | residual full med 2.4 px, rot-only med 270.9 px

@@ -1,0 +1,47 @@
+file,image,background,split,sheet,ground_truth,current_pipeline,failure_reason,md5
+gray_desk/IMG_9513.HEIC,9513,gray_desk,dev,blank,verified,ok,,19c3990338f9a8da46615acb14d3c485
+gray_desk/IMG_9514.HEIC,9514,gray_desk,dev,blank,verified,ok,,b629c26d01430bab6c317e942f4c7900
+gray_desk/IMG_9515.HEIC,9515,gray_desk,dev,blank,verified,ok,,25f1d709084b8927987d02dd6a430f15
+gray_desk/IMG_9516.HEIC,9516,gray_desk,dev,blank,verified,ok,,c7a35b28562bd8c43deaabd3e1c9fcac
+gray_desk/IMG_9517.HEIC,9517,gray_desk,dev,blank,verified,ok,,7915a8b131730a9294bb7290ebe5269f
+gray_desk/IMG_9518.HEIC,9518,gray_desk,dev,filled,verified,ok,,5f1bad3b3b981e93e30d6a624478a65b
+gray_desk/IMG_9519.HEIC,9519,gray_desk,dev,filled,verified,ok,,e6e2f4fea5b1ce1890f6b0bad1cfa0ff
+gray_desk/IMG_9520.HEIC,9520,gray_desk,dev,filled,verified,ok,,c177106a1f622f7f0f21b7741f5cbeba
+gray_desk/IMG_9521.HEIC,9521,gray_desk,dev,filled,verified,ok,,5f9ca6804b11f1dc3928efec127bd345
+gray_desk/IMG_9522.HEIC,9522,gray_desk,dev,filled,verified,ok,,ace2ad101bba4e926b08a23888542f49
+gray_desk/IMG_9524.HEIC,9524,gray_desk,dev,filled,verified,ok,,1e7a6d4c6d20a85868850d645b4aa9c0
+gray_desk/IMG_9525.HEIC,9525,gray_desk,dev,filled,verified,ok,,69aac39f2e1543a680196412cbdd11b4
+gray_desk/IMG_9526.HEIC,9526,gray_desk,dev,filled,verified,ok,,4ce51724334c1329ed7779bb3d13579f
+gray_desk/IMG_9527.HEIC,9527,gray_desk,dev,filled,verified,ok,,6606053718ce47a9d0c3d5d8cf66a047
+gray_desk/IMG_9528.HEIC,9528,gray_desk,dev,filled,verified,ok,,2542dd96e28090e5f3b6bed713d1fedf
+green_fabric/IMG_9694.HEIC,9694,green_fabric,test,filled,confirmed_by_reader,ok,,8934351be293cf55b696e92e776a4446
+green_fabric/IMG_9713.HEIC,9713,green_fabric,dev,filled,confirmed_by_reader,ok,,d84b5821ecedbb0730482f6068955948
+green_fabric/IMG_9714.HEIC,9714,green_fabric,test,filled,confirmed_by_reader,ok,,aeabea269a72780e51877a30ebe04ecc
+green_fabric/IMG_9715.HEIC,9715,green_fabric,dev,filled,confirmed_by_reader,ok,,807454b7ce52693f896d11a465bcdabc
+green_fabric/IMG_9716.HEIC,9716,green_fabric,dev,filled,confirmed_by_reader,ok,,5dc909c3da8a5644882207631ea45994
+green_fabric/IMG_9717.HEIC,9717,green_fabric,test,filled,confirmed_by_reader,ok,,421cb02e721470a02a5b0ef7e1328f49
+green_fabric/IMG_9718.HEIC,9718,green_fabric,dev,filled,confirmed_by_reader,ok,,69e397644b22ce7bc6c32d9579076dc7
+green_fabric/IMG_9719.HEIC,9719,green_fabric,test,filled,confirmed_by_reader,ok,,473c67e04fe59d57913687001869a5ad
+green_fabric/IMG_9720.HEIC,9720,green_fabric,test,filled,confirmed_by_reader,ok,,c410afc8802b1549cad02b06e6586ca2
+wood_desk/IMG_9690.HEIC,9690,wood_desk,test,filled,confirmed_by_reader,ok,,cf7f4bafcc983cd0baab1e45073f64f7
+wood_desk/IMG_9691.HEIC,9691,wood_desk,test,filled,visual_only,fail,segmentation: mask leaks into wood grain,61a8d5d4752375146e70a068ac69737b
+wood_desk/IMG_9692.HEIC,9692,wood_desk,test,filled,visual_only,fail,segmentation: mask leaks into wood grain,87859e5ad64a8677108afb6b440a4c0e
+wood_desk/IMG_9693.HEIC,9693,wood_desk,dev,filled,visual_only,fail,segmentation: mask leaks into wood grain,3da6be6af6fd9adf7cdeb5b0c7169291
+wood_desk/IMG_9705.HEIC,9705,wood_desk,dev,filled,visual_only,fail,wrong orientation (clipped-corner detection),c522730fa3a0b1be190d7098905c0d09
+wood_desk/IMG_9706.HEIC,9706,wood_desk,test,filled,visual_only,fail,wrong orientation (clipped-corner detection),7d1a0d3b926eb86e1df37264b80f812b
+wood_desk/IMG_9707.HEIC,9707,wood_desk,dev,filled,visual_only,fail,segmentation: mask leaks into wood grain,d58db55727490180cbc066d948028cf2
+wood_desk/IMG_9708.HEIC,9708,wood_desk,dev,filled,visual_only,fail,segmentation: mask leaks into wood grain,c9db28036500b7b16341b1ddb5968f6f
+wood_desk/IMG_9709.HEIC,9709,wood_desk,dev,filled,visual_only,fail,wrong orientation (clipped-corner detection),c7a3395a1aae9dc5825744f83744a7d0
+wood_desk/IMG_9710.HEIC,9710,wood_desk,test,filled,visual_only,fail,segmentation: mask leaks into wood grain,34a315b8e0d9c6494e4641b1120c0445
+wood_desk/IMG_9711.HEIC,9711,wood_desk,dev,filled,visual_only,fail,wrong orientation (clipped-corner detection),053d978d3fae534f6e2dd3bfbf5cc690
+wood_desk/IMG_9712.HEIC,9712,wood_desk,test,filled,visual_only,fail,segmentation: mask leaks into wood grain,fa327becb95f4b9777f4c85279b395be
+whiteboard/IMG_9695.HEIC,9695,whiteboard,test,filled,visual_only,fail,segmentation: white sheet on white background,f5e8c9ce27f2db0f540b55dc41768afb
+whiteboard/IMG_9696.HEIC,9696,whiteboard,dev,filled,visual_only,fail,segmentation: white sheet on white background,47340f70b8900ed00843a6bb55a4a823
+whiteboard/IMG_9697.HEIC,9697,whiteboard,test,filled,visual_only,fail,segmentation: white sheet on white background,0d149aa193088eac1bdf866d0e568d91
+whiteboard/IMG_9698.HEIC,9698,whiteboard,test,filled,visual_only,fail,segmentation: white sheet on white background,253aba0c43ff130270f5c387500b9cb5
+whiteboard/IMG_9699.HEIC,9699,whiteboard,test,filled,visual_only,fail,segmentation: white sheet on white background,51cd4b76b55f5b809ae7f17678dd689e
+whiteboard/IMG_9700.HEIC,9700,whiteboard,dev,filled,visual_only,fail,segmentation: white sheet on white background,ca6fc8394b8591ac33b779610b0415b6
+whiteboard/IMG_9701.HEIC,9701,whiteboard,dev,filled,visual_only,fail,segmentation: white sheet on white background,65817e271c05fa00b3dace026e790b69
+whiteboard/IMG_9702.HEIC,9702,whiteboard,dev,filled,visual_only,fail,segmentation: white sheet on white background,c0fa58e52f225766ed2d1e19c01daf43
+whiteboard/IMG_9703.HEIC,9703,whiteboard,test,filled,visual_only,fail,segmentation: white sheet on white background,d57a45b7dcc7cd71c4a5f3fb19c71c5f
+whiteboard/IMG_9704.HEIC,9704,whiteboard,dev,filled,visual_only,fail,segmentation: white sheet on white background,99331a1b4567c4800011fe562e4090b8

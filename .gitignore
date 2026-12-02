@@ -1,0 +1,11 @@
+# UVDoc is cloned by setup_uvdoc.py
+third_party/
+# generated rectified images / overlays (re-created by the scripts)
+geometry/results/rectified/
+geometry/results/detection/
+omr/results/overlay/
+ai/results/rectified/
+# photos are not in the repo (see README); manifest.csv lists them
+dataset/*/
+__pycache__/
+*.pyc
