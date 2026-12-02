@@ -1,7 +1,7 @@
 # Answer-sheet image processing: geometric correction + bubble / ID reader
 
 Artifact 1 of the project (geometric distortion) and the shared reader.
-The illumination module (Jingyi He) is in https://github.com/JaneeetHe/omr_illum ; the combined pipeline calls it after this step.
+The illumination module (Jingyi He) is in `illumination/` (see `illumination/README.md`); the combined pipeline calls it after this step.
 
 ## Install
     pip install -r requirements_geometry.txt
@@ -23,7 +23,9 @@ r = robust.correct_geometry_v2(bgr)               # r.full: COLOR 1200 x 3106, u
 r = uvdoc_correct.correct_ai(bgr, variant="hybrid", register=False)
 
 sheet = r.full
-# hand `sheet` (color!) to illum.illumination_correct(sheet)  -> binary, or read it directly:
+# sys.path.insert(0, "illumination"); import illum
+# binary = illum.illumination_correct(sheet)   # color in, 1000 x 2590 binary out (ink = 0)
+# or read it directly:
 tpl  = omr.build_template([...rectified blank sheets...])   # see omr/run_omr.py
 read = omr.read_sheet(sheet, tpl, refine_rows=True)          # read.selected, read.improper, read.id_string
 ```
@@ -42,6 +44,7 @@ Illumination's `illumination_correct` resizes to 1000 x 2590, so it accepts this
 | `omr/run_omr.py` | reads the rectified gray-desk sheets, compares to the consensus |
 | `ai/uvdoc_correct.py` | UVDoc wrapper (variants raw / crop / hybrid) |
 | `ai/eval_ai.py` | `python ai/eval_ai.py dev\|test` all conventional and AI variants |
+| `illumination/` | artifact 2, uneven illumination (Jingyi He): Otsu / Sauvola / red channel + background normalization / DE-GAN, 44 photos in `illumination/photos/`, see its README |
 | `dataset/` | `manifest.csv` (46 photos of one filled card on 4 backgrounds, dev/test split by background, seed 253) and `make_split.py`. **The photos are not in the repo**: put the HEIC files in `dataset/gray_desk/`, `green_fabric/`, `wood_desk/`, `whiteboard/` (names and md5 are in the manifest) |
 | `*/results/` | metric CSVs and figures (rectified images and overlays are regenerated) |
 

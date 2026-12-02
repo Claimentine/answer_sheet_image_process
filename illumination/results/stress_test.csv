@@ -1,0 +1,64 @@
+condition,index,method,FP,FN,accuracy
+clean,1.13,Otsu,49,0,0.902
+clean,1.13,Sauvola,22,0,0.956
+clean,1.13,+red,0,0,1.0
+clean,1.13,+norm,25,0,0.95
+clean,1.13,+red+norm (ours),0,0,1.0
+clean,1.13,DE-GAN (pretrained),384,4,0.22399999999999998
+clean,1.13,DE-GAN (fine-tuned),1,0,0.998
+gradient 0.6,2.3,Otsu,240,0,0.52
+gradient 0.6,2.3,Sauvola,14,0,0.972
+gradient 0.6,2.3,+red,0,0,1.0
+gradient 0.6,2.3,+norm,26,0,0.948
+gradient 0.6,2.3,+red+norm (ours),0,0,1.0
+gradient 0.6,2.3,DE-GAN (pretrained),427,2,0.14200000000000002
+gradient 0.6,2.3,DE-GAN (fine-tuned),1,0,0.998
+gradient 0.85 + noise,4.31,Otsu,210,0,0.5800000000000001
+gradient 0.85 + noise,4.31,Sauvola,13,0,0.974
+gradient 0.85 + noise,4.31,+red,0,0,1.0
+gradient 0.85 + noise,4.31,+norm,30,0,0.94
+gradient 0.85 + noise,4.31,+red+norm (ours),0,0,1.0
+gradient 0.85 + noise,4.31,DE-GAN (pretrained),428,1,0.14200000000000002
+gradient 0.85 + noise,4.31,DE-GAN (fine-tuned),1,0,0.998
+local 0.55 soft,2.3,Otsu,214,0,0.5720000000000001
+local 0.55 soft,2.3,Sauvola,8,0,0.984
+local 0.55 soft,2.3,+red,0,0,1.0
+local 0.55 soft,2.3,+norm,25,0,0.95
+local 0.55 soft,2.3,+red+norm (ours),0,0,1.0
+local 0.55 soft,2.3,DE-GAN (pretrained),401,5,0.18799999999999994
+local 0.55 soft,2.3,DE-GAN (fine-tuned),1,0,0.998
+local 0.85 hard,6.97,Otsu,203,0,0.594
+local 0.85 hard,6.97,Sauvola,21,0,0.958
+local 0.85 hard,6.97,+red,16,0,0.968
+local 0.85 hard,6.97,+norm,28,0,0.944
+local 0.85 hard,6.97,+red+norm (ours),0,0,1.0
+local 0.85 hard,6.97,DE-GAN (pretrained),292,17,0.382
+local 0.85 hard,6.97,DE-GAN (fine-tuned),73,3,0.848
+half 0.65 soft,3.25,Otsu,263,0,0.474
+half 0.65 soft,3.25,Sauvola,12,0,0.976
+half 0.65 soft,3.25,+red,0,0,1.0
+half 0.65 soft,3.25,+norm,24,0,0.952
+half 0.65 soft,3.25,+red+norm (ours),0,0,1.0
+half 0.65 soft,3.25,DE-GAN (pretrained),402,0,0.19599999999999995
+half 0.65 soft,3.25,DE-GAN (fine-tuned),2,0,0.996
+half 0.90 soft,11.29,Otsu,258,4,0.476
+half 0.90 soft,11.29,Sauvola,19,0,0.962
+half 0.90 soft,11.29,+red,0,0,1.0
+half 0.90 soft,11.29,+norm,27,0,0.946
+half 0.90 soft,11.29,+red+norm (ours),0,0,1.0
+half 0.90 soft,11.29,DE-GAN (pretrained),264,7,0.45799999999999996
+half 0.90 soft,11.29,DE-GAN (fine-tuned),104,0,0.792
+half 0.90 hard,11.33,Otsu,258,5,0.474
+half 0.90 hard,11.33,Sauvola,16,0,0.968
+half 0.90 hard,11.33,+red,8,0,0.984
+half 0.90 hard,11.33,+norm,25,0,0.95
+half 0.90 hard,11.33,+red+norm (ours),0,0,1.0
+half 0.90 hard,11.33,DE-GAN (pretrained),257,7,0.472
+half 0.90 hard,11.33,DE-GAN (fine-tuned),111,0,0.778
+half 0.90 + noise,7.81,Otsu,258,4,0.476
+half 0.90 + noise,7.81,Sauvola,19,0,0.962
+half 0.90 + noise,7.81,+red,0,0,1.0
+half 0.90 + noise,7.81,+norm,57,0,0.886
+half 0.90 + noise,7.81,+red+norm (ours),0,0,1.0
+half 0.90 + noise,7.81,DE-GAN (pretrained),196,10,0.5880000000000001
+half 0.90 + noise,7.81,DE-GAN (fine-tuned),39,0,0.922

@@ -1,0 +1,30 @@
+# ---- model weights (too large for GitHub, >100 MB) ----
+# pretrained DE-GAN weights: download from the link in DE-GAN/README.md
+# fine-tuned weights: regenerate with finetune_degan.py / the notebook
+weights/
+*.h5
+*.weights.h5
+
+# ---- generated per-image outputs (re-created by compare.py / run_all.py) ----
+# keep: summary.csv, stress_test.csv, accuracy_vs_index.png, real_examples.png
+results/*__*.png
+results/*__*.jpg
+
+# ---- Python / Jupyter ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.log
+
+# ---- environments ----
+.venv/
+venv/
+env/
+.env
+
+# ---- editors / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
