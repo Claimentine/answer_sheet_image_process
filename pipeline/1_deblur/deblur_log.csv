@@ -1,0 +1,17 @@
+photo,deblurred,method
+bend_blur_01.jpg,True,restormer
+bend_blur_02.jpg,True,restormer
+bend_shadow_01.jpg,False,
+bend_shadow_02.jpg,False,
+bend_shadow_blur_01.jpg,True,restormer
+bend_shadow_blur_02.jpg,True,restormer
+bendmild_shadow_01.jpg,False,
+bendmild_shadow_02.jpg,False,
+bendmild_shadow_blur_01.jpg,True,restormer
+bendmild_shadow_blur_02.jpg,True,restormer
+tilt_blur_01.jpg,True,restormer
+tilt_blur_02.jpg,True,restormer
+tilt_shadow_01.jpg,False,
+tilt_shadow_02.jpg,False,
+tilt_shadow_blur_01.jpg,True,restormer
+tilt_shadow_blur_02.jpg,True,restormer

@@ -20,15 +20,17 @@ MARGIN = 0.08          # extra space around the sheet, as a share of its size
 
 def sheet_mask(img):
     hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
-    paper = (hsv[..., 1] < 70) & (hsv[..., 2] > 120)
+    paper = (hsv[..., 1] < 70) & (hsv[..., 2] > 80)
     red = ((hsv[..., 0] < 10) | (hsv[..., 0] > 160)) & (hsv[..., 1] > 60)
     m = (paper | red).astype(np.uint8) * 255
     k = max(img.shape[:2]) // 100
     m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((k, k), np.uint8))
     m = cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((k, k), np.uint8))
     n, lab, stats, _ = cv2.connectedComponentsWithStats(m)
-    biggest = 1 + np.argmax(stats[1:, cv2.CC_STAT_AREA])
-    return (lab == biggest).astype(np.uint8)
+    # the sheet is the region with the most red print (a gray floor or wall has none)
+    red_count = np.bincount(lab[red], minlength=n)
+    best = 1 + np.argmax(red_count[1:])
+    return (lab == best).astype(np.uint8)
 
 
 def timing_marks_on_left(img, mask):
