@@ -34,6 +34,7 @@ FEAT_TEMPLATE_W = 800
 RATIO = 0.8
 RANSAC_PX = 6.0      # in output-frame pixels
 MIN_INLIERS = 60
+MIN_INLIERS_ONE_TO_ONE = 40  # fallback with unique template points
 
 _cache = {}
 
@@ -84,14 +85,43 @@ def register_by_features(bgr):
     good = [p[0] for p in knn if len(p) == 2 and p[0].distance < RATIO * p[1].distance]
     if len(good) < MIN_INLIERS:
         return None, 0
-    A = np.float32([kp[m.queryIdx].pt for m in good])
-    B = t["pts"][[m.trainIdx for m in good]]
-    cv2.setRNGSeed(0)
-    H, inl = cv2.findHomography(A, B, cv2.USAC_MAGSAC, RANSAC_PX, maxIters=20000, confidence=0.999)
-    n = 0 if H is None else int(inl.sum())
-    if H is None or n < MIN_INLIERS:
-        return None, n
-    return H @ S, n
+    def fit(matches):
+        A = np.float32([kp[m.queryIdx].pt for m in matches])
+        B = t["pts"][[m.trainIdx for m in matches]]
+        cv2.setRNGSeed(0)
+        H, inl = cv2.findHomography(A, B, cv2.USAC_MAGSAC, RANSAC_PX, maxIters=20000, confidence=0.999)
+        return (None, 0) if H is None else (H @ S, int(inl.sum()))
+
+    H, n = fit(good)
+    if n >= MIN_INLIERS and _plausible(H, bgr.shape):
+        return H, n
+    # Many photo features may match the same template point (the form repeats itself); RANSAC can
+    # then prefer a degenerate fit that squeezes the sheet into a point. Retry one-to-one.
+    best = {}
+    for m in sorted(good, key=lambda m: m.distance):
+        best.setdefault(tuple(np.round(t["pts"][m.trainIdx]).astype(int)), m)
+    if len(best) >= MIN_INLIERS_ONE_TO_ONE:
+        H, n = fit(list(best.values()))
+        if n >= MIN_INLIERS_ONE_TO_ONE and _plausible(H, bgr.shape):
+            return H, n
+    return None, n
+
+
+def _plausible(H, shape):
+    """Could this homography be a photo of the sheet? The sheet outline mapped back into the photo
+    must be a convex, unmirrored quadrilateral of reasonable size with similar opposite sides."""
+    if np.linalg.matrix_rank(H) < 3:
+        return False
+    rect = np.float64([[0, 0], [geom.OUT_W - 1, 0], [geom.OUT_W - 1, geom.OUT_H - 1], [0, geom.OUT_H - 1]])
+    q = cv2.perspectiveTransform(rect[None], np.linalg.inv(H))[0]
+    edges = np.roll(q, -1, axis=0) - q
+    nxt = np.roll(edges, -1, axis=0)
+    turns = edges[:, 0] * nxt[:, 1] - edges[:, 1] * nxt[:, 0]
+    area = 0.5 * np.sum(q[:, 0] * np.roll(q[:, 1], -1) - q[:, 1] * np.roll(q[:, 0], -1))
+    side = np.linalg.norm(edges, axis=1)
+    if not (np.all(turns > 0) and 0.05 < area / (shape[0] * shape[1]) < 1.5):
+        return False
+    return max(side[0], side[2]) < 3 * min(side[0], side[2]) and max(side[1], side[3]) < 3 * min(side[1], side[3])
 
 
 def _warp_from_mid(bgr, H_full, out_w, out_h):
