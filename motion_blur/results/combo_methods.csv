@@ -1,0 +1,11 @@
+photo,none,wiener,rl,restormer,rl_hand_kernel
+bend_blur_01,,,,,
+bend_blur_02,,85.0,71.7,88.3,
+bend_shadow_blur_01,,,,,
+bend_shadow_blur_02,40.0,58.3,46.7,51.7,
+bendmild_shadow_blur_01,86.7,90.0,80.0,90.0,
+bendmild_shadow_blur_02,,,,75.0,90.0
+tilt_blur_01,48.3,61.7,60.0,58.3,
+tilt_blur_02,56.7,51.7,53.3,55.0,
+tilt_shadow_blur_01,10.0,21.7,23.3,25.0,
+tilt_shadow_blur_02,13.3,35.0,,25.0,

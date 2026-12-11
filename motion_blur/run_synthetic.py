@@ -52,7 +52,7 @@ def cut(img, box):
 
 photos, grids, boxes = [], [], []
 for i in range(10):
-    img = cv2.imread(f"data/sheet_{i}.jpg")
+    img = cv2.imread(f"data/sharp/sheet_{i}.jpg")
     grid = omr.build_grid(img)
     box = answer_box(grid)
     grid["centers"] = grid["centers"] - np.array(box[:2], np.float32)
