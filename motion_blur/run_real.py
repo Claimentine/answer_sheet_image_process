@@ -3,7 +3,7 @@
 Pipeline for each photo:  turn upright -> crop to the sheet -> deblur -> straighten -> read answers
 (deblurring goes before straightening, because straightening would bend the blur kernel)
 
-Put the photos in real/, run run_synthetic.py first (for tuned_params.json), then:
+Put the photos in data/real/, run run_synthetic.py first (for tuned_params.json), then:
          python run_real.py
 Output:  results/real/  and  results/real_*.csv
 """
@@ -33,7 +33,7 @@ THRESHOLD = 0.32
 if os.path.exists("results/threshold.txt"):
     THRESHOLD = float(open("results/threshold.txt").read())
 
-paths = sorted(glob.glob("real/*.jpg") + glob.glob("real/*.jpeg") + glob.glob("real/*.png"))
+paths = sorted(glob.glob("data/real/*.jpg") + glob.glob("data/real/*.jpeg") + glob.glob("data/real/*.png"))
 print(len(paths), "photos | threshold =", THRESHOLD)
 
 
