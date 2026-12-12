@@ -1,0 +1,15 @@
+# All three artifacts and the combined pipeline (tested with Python 3.12)
+numpy
+scipy
+opencv-python
+scikit-image
+pillow
+pillow-heif        # reads the HEIC photos of the geometry set
+matplotlib
+pandas
+tqdm
+torch              # CPU build is enough: UVDoc (1-2 s per photo), Restormer (slow on CPU)
+einops             # Restormer
+
+# Only for DE-GAN (illumination/degan.py, fine-tuning); not needed for the pipeline:
+# tensorflow-cpu

@@ -1,7 +1,0 @@
-numpy
-scipy
-opencv-python
-pillow
-pillow-heif
-matplotlib
-torch          # CPU build is enough (UVDoc, ~2 s per photo)
